@@ -7,7 +7,7 @@
 - Treat agent claims as untrusted. Compare durable before and after state independently. Include negative controls and evaluator mutants when extending contracts.
 - Exercise real PostgreSQL, contention and process failures for transaction changes. Run tests and report actual outcomes and limitations. Keep benchmark inputs and evidence reproducible.
 - Keep architecture decisions, research and README current. Treat competitive advantages as hypotheses until demonstrated. Avoid unsupported readiness claims.
-- Commit coherent milestones. Never use codex in branch names. Exclude secrets, environments, generated databases and run artifacts. Review staged files before committing.
+- Commit coherent milestones. Use project-specific branch names without development-tool attribution. Exclude secrets, environments, generated databases and run artifacts. Review staged files before committing.
 - Keep dependencies minimal. Defer UI work until the transaction and verification foundation works.
 - Reuse the local Ollama service and installed models. Probe native calling before new integrations. Run model experiments sequentially, default thinking off and bound context, output and runtime.
 - Never persist hidden reasoning. Retain malformed calls, incomplete trials, policy failures and measured timing and token counters. Keep different model budgets separate in comparisons.

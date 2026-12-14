@@ -2,17 +2,17 @@
 
 **Name** · RiskForgeAI
 
-**Description** · Test AI refund agents against committed transactions. Compare baseline and protected runs, inspect failures and verify release decisions using synthetic PostgreSQL evidence.
+**Description** · AI agent assurance and financial operational risk engineering platform with deterministic verification, fault injection, runtime protection and evidence-backed release gates.
 
-**Topics** · `ai-agents`, `agent-evaluation`, `ai-safety`, `operational-risk`, `fault-injection`, `idempotency`, `reliability-engineering`, `postgresql`, `fastapi`, `ollama`, `nextjs`, `python`
+**Topics** · `ai-agents`, `agent-evaluation`, `agentic-ai`, `ai-safety`, `ai-engineering`, `operational-risk`, `financial-risk`, `fault-injection`, `idempotency`, `reliability-engineering`, `llmops`, `postgresql`, `fastapi`, `ollama`, `nextjs`, `python`, `distributed-systems`
 
-**Release title** · RiskForge AI v0.1.0 — Recorded refund assurance
+**Release title** · RiskForge AI v0.1.0 — Agent Assurance and Financial Risk Engineering
 
-Use the [release body](github-v0.1.0.md). Set the homepage and replace the README placeholder only after checking an approved public demo.
+Use the [release body](github-v0.1.0.md). Set the homepage and add a README demo link only after checking an approved public demo.
 
 ## Provenance boundary
 
-Publish a fresh source snapshot with its own root commit. Keep the development repository private and retain its original revision identities. The recording metadata refers to these development commits.
+The public source snapshot has its own root commit. The development history remains private. The recording metadata refers to these development commits.
 
 | Cohort | Original Git revision |
 |---|---|
