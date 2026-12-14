@@ -2,7 +2,7 @@
 
 RiskForge tests whether an AI agent carried out a refund correctly. It compares the agent's claim with the transactions that actually committed, then traces discrepancies back to tool calls, faults and policy decisions.
 
-[Run the recording locally](#recorded-demo) · [Case study](docs/case-study.md) · [v0.1.0 verification](docs/releases/v0.1.0.md)
+**[Live Demo](https://riskforge-ai.pages.dev/)** · [Run the recording locally](#recorded-demo) · [Case study](docs/case-study.md) · [v0.1.0 verification](docs/releases/v0.1.0.md)
 
 ![RiskForge overview showing the recorded baseline and protected trials](docs/screenshots/overview.png)
 

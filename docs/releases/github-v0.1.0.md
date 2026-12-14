@@ -1,5 +1,7 @@
 ## RiskForge AI v0.1.0
 
+**[Live Demo](https://riskforge-ai.pages.dev/)** · Read-only synthetic experiments
+
 RiskForge compares an AI agent’s refund claim with committed PostgreSQL transactions. The recorded console lets reviewers inspect paired executions, tool calls, fault events, policy decisions and ledger changes without running a model.
 
 The local regression suites passed 92 backend tests and 12 browser tests. The scenario registry covers 15 operational risk cases.

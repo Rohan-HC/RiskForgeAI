@@ -8,7 +8,9 @@
 
 **Release title** · RiskForge AI v0.1.0 — Agent Assurance and Financial Risk Engineering
 
-Use the [release body](github-v0.1.0.md). Set the homepage and add a README demo link only after checking an approved public demo.
+**[Live Demo](https://riskforge-ai.pages.dev/)** · [Release notes](https://github.com/Rohan-HC/RiskForgeAI/releases/tag/v0.1.0)
+
+Cloudflare Pages serves the audited static package from project `riskforge-ai` on production branch `main`. Deployment `eee7e6eb-d2b0-4d8e-a546-bb5eeea98da8` uses the [verified ZIP](v0.1.0.md). The local API, database and inference service remain private.
 
 ## Provenance boundary
 
