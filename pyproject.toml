@@ -1,0 +1,19 @@
+[project]
+name = "riskforge-ai"
+version = "0.1.0"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "httpx>=0.28,<1",
+    "fastapi>=0.120,<1",
+    "uvicorn>=0.35,<1",
+    "sqlalchemy>=2.0.44,<2.1",
+    "psycopg[binary]>=3.2.12,<4",
+    "alembic>=1.17,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10", "hypothesis>=6.140,<7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
