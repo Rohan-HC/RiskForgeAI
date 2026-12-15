@@ -38,9 +38,11 @@ for (const [dir, info] of Object.entries(packages)) {
 }
 writeFileSync(
   "out/THIRD-PARTY-NOTICES.txt",
-  projectTerms + [...notices]
-    .map(([terms, names]) => names.join(", ") + "\n\n" + terms)
-    .join("\n\n---\n\n") + "\n",
+  projectTerms +
+    [...notices]
+      .map(([terms, names]) => names.join(", ") + "\n\n" + terms)
+      .join("\n\n---\n\n") +
+    "\n",
 );
 
 const hashes = new Set();

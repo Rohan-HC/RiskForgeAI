@@ -20,3 +20,14 @@ playwright-report/
 *.tsbuildinfo
 next-env.d.ts
 *.log
+.idea/
+.vscode/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+venv/
+*.tmp
+*.pfx
+*.p12
+.DS_Store
