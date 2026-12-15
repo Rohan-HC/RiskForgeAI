@@ -2,7 +2,7 @@
 
 RiskForge tests whether an AI agent carried out a refund correctly. It compares the agent's claim with the transactions that actually committed, then traces discrepancies back to tool calls, faults and policy decisions.
 
-**[Live Demo](https://riskforge-ai.pages.dev/)** · [Run the recording locally](#recorded-demo) · [Case study](docs/case-study.md) · [v0.1.0 verification](docs/releases/v0.1.0.md)
+**[Live demo](https://riskforge-ai.pages.dev/)** · [Results](#what-the-experiment-showed) · [Architecture](#how-it-works) · [Recorded demo](#recorded-demo) · [Local lab](#local-lab) · [Case study](docs/case-study.md) · [v0.1.0 verification](docs/releases/v0.1.0.md)
 
 ![RiskForge overview showing the recorded baseline and protected trials](docs/screenshots/overview.png)
 
@@ -71,6 +71,15 @@ Open [the overview](http://127.0.0.1:4173/). Select **Risk findings**, inspect a
 
 Use Python 3.14 with uv and Docker Desktop on a trusted workstation. Run from the root in a separate terminal. Stop any frontend development server before reinstalling dependencies.
 
+Use a dedicated database. The tests and benchmark write synthetic transactions. By default PostgreSQL listens on loopback port 55432. If another checkout already uses it, set both variables below in each lab terminal before starting Compose, migrations, tests or the local console. Choose an unused port and a new Compose project name to isolate the database volume. PowerShell passes these settings to both Compose and Python.
+
+```powershell
+$env:RISKFORGE_DB_PORT = '55589'
+$env:COMPOSE_PROJECT_NAME = 'riskforge-review'
+```
+
+Run the following with the defaults or your chosen settings.
+
 ```powershell
 uv sync --locked
 docker compose up -d --wait db
@@ -83,6 +92,12 @@ python scripts/verify_study.py
 The scripted benchmark includes a deliberate duplicate. The verifier reads the committed recordings without using the application evaluator. For fresh model runs, start an existing loopback Ollama with `qwen3:1.7b` and follow the [benchmark procedure](docs/benchmark-methodology.md). New databases start without historical experiments.
 
 After installing frontend packages as above, run `npm run local` inside `frontend`. The [local console](http://127.0.0.1:3000/) pairs with FastAPI on loopback port 8001 using a temporary server-side token. A queued plan requires an explicit local CLI command to run. See [testing and contribution instructions](CONTRIBUTING.md) for TypeScript, browser tests and workflow validation.
+
+## Verification coverage
+
+The [v0.1.0 report](docs/releases/v0.1.0.md) records 104 automated tests across two suites. The GitHub Actions [workflow](.github/workflows/ci.yml) runs the backend suite (92 tests at release) and scripted benchmark against PostgreSQL 17. The 12 Playwright tests run separately in Chrome. They cover the static recording, responsive layouts and local API boundary. See [browser prerequisites](CONTRIBUTING.md#local-checks-on-windows) before running the full suite.
+
+The 198 recorded trials are experimental observations, separate from the test count. Verify them with `python scripts/verify_study.py` from the repository root. This check requires neither PostgreSQL nor Ollama.
 
 ## Scope and security
 
