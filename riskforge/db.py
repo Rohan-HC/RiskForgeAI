@@ -1,10 +1,15 @@
+import os
 from uuid import uuid4
 
 from sqlalchemy import create_engine, text
 from sqlalchemy.pool import NullPool
 
+db_port = int(os.environ.get("RISKFORGE_DB_PORT", "55432"))
+if not 1 <= db_port <= 65535:
+    raise ValueError("RISKFORGE_DB_PORT must be between 1 and 65535")
+
 engine = create_engine(
-    "postgresql+psycopg://postgres@127.0.0.1:55432/riskforge",
+    f"postgresql+psycopg://postgres@127.0.0.1:{db_port}/riskforge",
     poolclass=NullPool,
 )
 
